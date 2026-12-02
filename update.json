@@ -1,9 +1,9 @@
 {
   "arraylist": {
-    "latest": "3.5.1",
+    "latest": "3.5.2",
     "changes": [
-      "Added supported for MCreator 2026.2",
-      "Added support for Fabric and NeoForge 26.1.2"
+      "Added supported for MCreator 2026.3",
+      "Added support for Fabric and NeoForge 26.3"
     ]
   }
 }
